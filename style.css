@@ -1,0 +1,100 @@
+:root {
+  --clr-neon: hsl(317, 100%, 54%);
+  --clr-bg: hsl(323, 21%, 16%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(to right, #3f5efb, #fc466b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.wrapper {
+  text-align: center;
+  width: 90%;
+  max-width: 1000px;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+}
+
+.dice-container {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+.dice-area {
+  text-align: center;
+}
+
+.dice-area p {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.dice-area img {
+  width: 180px;
+  max-width: 100%;
+}
+
+/* Button */
+.neon-button {
+  font-size: 1.4rem;
+  padding: 12px 30px;
+  border-radius: 8px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.neon-button:hover {
+  background: white;
+  color: #fc466b;
+  transform: scale(1.05);
+}
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.3rem;
+  }
+
+  .dice-area p {
+    font-size: 1.4rem;
+  }
+
+  .dice-area img {
+    width: 140px;
+  }
+
+  .dice-container {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .neon-button {
+    font-size: 1.2rem;
+    padding: 10px 24px;
+  }
+}
